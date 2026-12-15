@@ -1,0 +1,10 @@
+# model checkpoints and data (large / not redistributable)
+*.pt
+all_books.txt
+all_books_clean.txt
+
+# python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
